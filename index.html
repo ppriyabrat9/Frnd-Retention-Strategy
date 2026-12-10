@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRND Growth Plan · Retention first · Preetam Priyabrat</title>
+<meta name="description" content="A retention-led growth plan for FRND, with a Meta Ad Library and Instagram audit. Independent work by Preetam Priyabrat.">
+<link rel="icon" href="assets/img/logos/ico-frnd.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;900&family=Geist+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17110F;--cream:#FFF7F2;--pink:#FF3E84;--pk2:#FFE3EE;--yellow:#FFD426;--cyan:#4FE3FF;--purple:#8B4DFF;--orange:#FF6A1F;--green:#22C55E;--blue:#12B5E0;
+--ink70:rgba(23,17,15,.72);--ink55:rgba(23,17,15,.58);--line:rgba(23,17,15,.13);
+--display:"Gabarito","Arial Black",Impact,sans-serif;--body:"Plus Jakarta Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;--r:20px;--sh:4px 4px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--cream);color:var(--ink);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+section{padding:52px 0;scroll-margin-top:70px}
+.band{background:#fff;border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink)}
+.dark{background:var(--ink);color:var(--cream)}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.kick{display:inline-block;background:var(--ink);color:#fff;border-radius:99px;padding:5px 13px;margin-bottom:12px}
+.dark .kick{background:var(--pink)}
+h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:-.025em;line-height:1}
+h2{font-size:clamp(34px,4.6vw,54px);margin-bottom:10px}
+h2 em,h1 em,.big em{font-style:normal;color:var(--pink)}
+h3{font-size:23px;letter-spacing:-.01em;line-height:1.1;margin-bottom:7px}
+.lede{font-size:19px;color:var(--ink70);max-width:860px;margin-bottom:24px}
+.dark .lede{color:rgba(255,247,242,.78)}
+.big{font-family:var(--display);font-weight:900;font-size:clamp(24px,2.8vw,34px);line-height:1.12;letter-spacing:-.02em}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:var(--r);box-shadow:var(--sh);padding:20px}
+.grid{display:grid;gap:16px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.s2{grid-column:span 2}
+.num{font-family:var(--display);font-weight:900;letter-spacing:-.03em;line-height:1}
+.pill{display:inline-block;border:2px solid var(--ink);border-radius:99px;padding:3px 11px;font-size:14px;font-weight:700;background:#fff;white-space:nowrap}
+.p-pk{background:var(--pink);color:#fff}.p-y{background:var(--yellow)}.p-c{background:var(--cyan)}.p-u{background:var(--purple);color:#fff}.p-o{background:var(--orange);color:#fff}.p-g{background:#B9F5CF}.p-k{background:var(--ink);color:#fff}
+.tag{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:2px 8px;font-weight:600;margin:0 4px 4px 0}
+.t-ok{background:#D8F7E4;color:#0E7A3B}.t-part{background:#FFF0B3;color:#7A5B00}.t-no{background:#FFE3EE;color:#B0124B}
+ul.dots{list-style:none}ul.dots li{padding-left:20px;position:relative;margin:6px 0}
+ul.dots li:before{content:"";position:absolute;left:3px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.src{font-size:13.5px;color:var(--ink55);margin-top:14px;line-height:1.45}
+.dark .src{color:rgba(255,247,242,.6)}
+.call{border:2.5px solid var(--ink);border-radius:var(--r);padding:18px 22px;box-shadow:var(--sh);background:var(--yellow)}
+.call.pk{background:var(--pk2)}.call.cy{background:#DDF9FF}
+.mt{margin-top:16px}.mt2{margin-top:26px}
+.muted{color:var(--ink55)}
+.q{font-size:18px;line-height:1.45;font-weight:600}
+.q:before{content:"\201C";font-family:var(--display);color:var(--pink);font-size:44px;line-height:0;vertical-align:-16px;margin-right:4px}
+
+/* nav */
+.nav{position:sticky;top:10px;z-index:50;margin:10px auto 0;max-width:1200px;padding:0 14px}
+.nav-in{display:flex;align-items:center;gap:12px;background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:8px 10px 8px 18px;box-shadow:var(--sh)}
+.nav-in img{height:26px}
+.nav-links{display:flex;gap:4px;flex:1;justify-content:center;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{text-decoration:none;font-size:15px;font-weight:700;padding:7px 14px;border-radius:99px;white-space:nowrap}
+.nav-links a:hover,.nav-links a.on{background:var(--pink);color:#fff}
+.nav-cta{background:var(--ink);color:#fff;text-decoration:none;font-size:14px;font-weight:700;border-radius:99px;padding:8px 15px;white-space:nowrap}
+
+/* hero */
+.hero{background:var(--pink);margin-top:-62px;padding:104px 0 42px;color:#fff;position:relative;overflow:hidden}
+.hero .top{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center}
+.hero h1{font-size:clamp(52px,7.6vw,104px)}
+.hero h1 span{color:var(--ink);display:block}
+.hero p.sub{font-size:20px;margin-top:16px;color:rgba(255,255,255,.95);max-width:620px}
+.byline{display:flex;align-items:center;gap:12px;margin-top:20px}
+.byline img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top;border:2.5px solid var(--ink)}
+.byline div{font-size:15px;line-height:1.3}
+.thesis{background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:24px;box-shadow:6px 6px 0 var(--ink);padding:22px}
+.thesis .mono{color:var(--pink)}
+.thesis .big{margin:8px 0 12px}
+.thesis ol{list-style:none;counter-reset:t}
+.thesis li{counter-increment:t;display:grid;grid-template-columns:34px 1fr;gap:8px;padding:8px 0;border-top:1px dashed var(--line);font-size:16px}
+.thesis li:before{content:counter(t);font-family:var(--display);font-size:22px;color:#fff;background:var(--ink);border-radius:9px;width:30px;height:30px;display:grid;place-items:center}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:30px;background:var(--ink);border-radius:20px;border:2.5px solid var(--ink);overflow:hidden}
+.kpis div{padding:16px 16px 14px;border-right:1px solid rgba(255,247,242,.15)}
+.kpis div:last-child{border-right:0}
+.kpis .num{font-size:clamp(24px,2.5vw,34px);color:var(--pink);white-space:nowrap}
+.kpis span{display:block;font-size:14px;color:rgba(255,247,242,.82);margin-top:5px;line-height:1.3}
+.bubble{position:absolute;background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:16px;padding:6px 13px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 var(--ink)}
+
+/* flow */
+.flow{display:grid;grid-template-columns:1fr 54px 1fr 54px 1fr 54px 1fr;align-items:stretch;gap:0}
+.fnode{border:2.5px solid var(--ink);border-radius:18px;padding:16px;box-shadow:var(--sh);background:#fff}
+.fnode .ic{font-family:var(--display);font-size:30px;line-height:1;margin-bottom:6px}
+.fnode b{display:block;font-family:var(--display);font-size:21px;margin-bottom:4px}
+.fnode p{font-size:15.5px;color:var(--ink70);line-height:1.4}
+.farr{display:grid;place-items:center;font-family:var(--display);font-size:30px;color:var(--pink)}
+.mini-bars{display:flex;align-items:flex-end;gap:10px;height:150px;border-bottom:2.5px solid var(--ink);margin-top:8px}
+.mini-bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.mini-bars i{display:block;width:100%;background:var(--pink);border:2.5px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0}
+.mini-bars .arr i{background:repeating-linear-gradient(45deg,#fff,#fff 6px,#FFD6E5 6px,#FFD6E5 12px);border-style:dashed}
+.mini-bars b{font-family:var(--display);font-size:20px;margin-bottom:4px}
+.mini-x{display:flex;gap:10px}.mini-x span{flex:1;text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--ink55);padding-top:6px}
+.founder{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.founder .card{padding:18px;background:#FFFCFA}
+.founder .who{font-family:var(--mono);font-size:12.5px;color:var(--ink55);margin-top:10px;letter-spacing:.04em}
+
+/* engine */
+.verdict{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.leak{display:flex;flex-direction:column;gap:8px}
+.leak div{border:2.5px solid var(--ink);border-radius:14px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:16px}
+.leak div .num{font-size:28px}
+.meter{height:16px;border-radius:99px;border:2px solid var(--ink);background:#fff;overflow:hidden;margin:6px 0 2px}
+.meter i{display:block;height:100%}
+.stack{display:flex;height:66px;border:2.5px solid var(--ink);border-radius:14px;overflow:hidden}
+.stack div{display:flex;flex-direction:column;justify-content:center;padding:0 10px;border-right:2.5px solid var(--ink);font-weight:800;font-size:13.5px;line-height:1.15}
+.stack div:last-child{border-right:0}
+.stack div span{font-family:var(--display);font-size:24px}
+
+/* ads */
+.adstats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.adstats .card{padding:16px}
+.adstats .num{font-size:40px;color:var(--pink)}
+.adstats p{font-size:15px;color:var(--ink70);margin-top:5px;line-height:1.35}
+.lang{display:flex;flex-direction:column;gap:7px}
+.lang div{display:grid;grid-template-columns:96px 1fr 58px;gap:10px;align-items:center;font-weight:700;font-size:15.5px}
+.lang i{display:block;height:24px;border:2px solid var(--ink);border-radius:8px}
+.lang span{font-family:var(--mono);font-size:14px;text-align:right}
+.donut{width:150px;height:150px;border-radius:50%;border:2.5px solid var(--ink);background:conic-gradient(var(--pink) 0 88%,var(--yellow) 88% 96%,var(--cyan) 96% 100%);position:relative;flex:0 0 auto}
+.donut:after{content:"";position:absolute;inset:34px;background:#fff;border-radius:50%;border:2.5px solid var(--ink)}
+.legend{font-size:15.5px;line-height:1.7}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;border:2px solid var(--ink);margin-right:7px;vertical-align:-2px}
+.pages{display:flex;flex-wrap:wrap;gap:7px}
+.angles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.angle{border:2.5px solid var(--ink);border-radius:18px;background:#fff;box-shadow:3px 3px 0 var(--ink);padding:15px;display:flex;flex-direction:column}
+.angle h3{font-size:20px}
+.angle .ex{font-size:15px;background:var(--cream);border-radius:10px;padding:8px 10px;margin:6px 0;font-style:italic;line-height:1.38}
+.angle .ex+.ex{margin-top:0}
+.angle .who{font-size:14px;color:var(--ink55);margin-top:auto;padding-top:6px}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:2.5px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);font-size:15.5px}
+.tbl th{background:var(--ink);color:#fff;text-align:left;font-family:var(--mono);font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:500;padding:10px 12px}
+.tbl td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;line-height:1.4}
+.tbl td:first-child{font-weight:800}
+.tbl td img{width:24px;height:24px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:7px}
+.tbl tr.hl td{background:#FFF0F5}
+.tblwrap{overflow-x:auto;padding:0 6px 8px 0}
+.lt{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;margin-right:7px;vertical-align:middle}
+
+/* insta */
+.ig{display:flex;flex-direction:column;gap:8px}
+.ig div{display:grid;grid-template-columns:215px 1fr 100px;gap:10px;align-items:center;font-size:15px}
+.ig b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ig i{display:block;height:22px;border-radius:7px;border:2px solid var(--ink);background:var(--purple)}
+.ig span{font-family:var(--mono);font-size:13.5px;text-align:right}
+.ig .own i{background:var(--yellow)}
+
+/* retention */
+.audit{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.audit .card{padding:14px;box-shadow:3px 3px 0 var(--ink)}
+.audit h3{font-size:19px;margin:4px 0}
+.audit p{font-size:15px;color:var(--ink70);line-height:1.38}
+.shots{display:flex;gap:14px}
+.shots img{width:150px;border:2.5px solid var(--ink);border-radius:20px;box-shadow:3px 3px 0 var(--ink)}
+.life{display:grid;grid-template-columns:repeat(5,1fr);border:2.5px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);background:#fff}
+.life>div{border-right:2.5px solid var(--ink)}
+.life>div:last-child{border-right:0}
+.life .h{padding:12px 14px;border-bottom:2.5px solid var(--ink)}
+.life .h b{font-family:var(--display);font-size:21px;display:block;line-height:1.05}
+.life .h span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.life ul{list-style:none;padding:6px 14px 12px;font-size:15px;line-height:1.38}
+.life li{padding:7px 0;border-bottom:1px dashed var(--line)}
+.life li:last-child{border-bottom:0}
+.life li b{display:block;font-size:15.5px}
+.insp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.insp .card{padding:14px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;box-shadow:3px 3px 0 var(--ink)}
+.insp img,.insp .lt{width:44px;height:44px;border-radius:11px;border:2px solid var(--ink);font-size:18px}
+.insp b{font-size:16.5px;display:block}
+.insp p{font-size:15px;color:var(--ink70);line-height:1.38;margin-top:2px}
+.insp p span{color:var(--pink);font-weight:800}
+.coh{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.coh .card{padding:14px;box-shadow:3px 3px 0 var(--ink)}
+.coh h3{font-size:19px;margin:6px 0 4px}
+.coh p{font-size:15px;line-height:1.4;color:var(--ink70)}
+.coh p b{color:var(--ink)}
+.coh .host{background:#F2ECFF}
+.mocks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:start}
+.today{border:2.5px dashed var(--ink);border-radius:24px;padding:12px;background:#fff}
+.today .shots img{width:50%}
+.mock{border:3px solid var(--ink);border-radius:30px;background:#FFFCFA;box-shadow:var(--sh);padding:14px 14px 16px;font-size:14px;max-width:330px;margin:0 auto;width:100%}
+.mock .sb{display:flex;justify-content:space-between;font-weight:800;font-size:13px;margin-bottom:10px;padding:0 6px}
+.coin{display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--line);border-radius:99px;padding:2px 9px;font-weight:800;background:#fff}
+.coin i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFE98A,#F2B705);border:1px solid #C98E00;display:inline-block}
+.mkc{border-radius:16px;padding:12px;margin-top:9px;border:2px solid var(--ink)}
+.streak{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:9px 0}
+.streak div{border-radius:9px;padding:6px 0;text-align:center;font-weight:800;font-size:12px;border:1.5px solid rgba(23,17,15,.15);background:#fff}
+.streak .d{background:var(--pink);color:#fff;border-color:var(--ink)}.streak .t{border:2px solid var(--ink);background:var(--yellow)}
+.mkb{display:block;text-align:center;border-radius:99px;padding:9px;font-weight:800;margin-top:9px;border:2px solid var(--ink)}
+.frow{display:flex;gap:10px}
+.frow .f{text-align:center;font-size:12.5px;font-weight:700;position:relative}
+.av{width:54px;height:54px;border-radius:50%;border:2px solid var(--ink);overflow:hidden;margin:0 auto 3px;background:var(--yellow)}
+.av img{width:100%;height:100%;object-fit:cover}
+.frow .on{position:absolute;right:0;top:40px;width:13px;height:13px;border-radius:50%;background:var(--green);border:2px solid #fff}
+.rcpt div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.rcpt div b{font-weight:800}
+.heat{border-collapse:separate;border-spacing:4px;font-size:14px;width:100%}
+.heat th{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--ink55);text-align:center}
+.heat th:first-child{text-align:left}
+.heat td{height:32px;border-radius:8px;text-align:center;border:1.5px dashed rgba(23,17,15,.28);color:var(--ink55);font-family:var(--mono)}
+.heat td:first-child{border:0;text-align:left;font-family:var(--body);font-weight:700;color:var(--ink);white-space:nowrap;padding-right:6px}
+.heat tr.tg td:not(:first-child){border:2px solid var(--ink);background:var(--pk2);color:var(--ink);font-weight:600}
+pre{font-family:var(--mono);font-size:13px;line-height:1.55;background:var(--ink);color:#FFE3EE;border-radius:16px;padding:14px 16px;overflow-x:auto;border:2.5px solid var(--ink)}
+pre .k{color:var(--yellow)}pre .c{color:rgba(255,247,242,.5)}
+
+/* stage mockups */
+.stagem{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+.mp{border:3px solid var(--ink);border-radius:26px;background:#FFFCFA;box-shadow:3px 3px 0 var(--ink);padding:11px 11px 13px;font-size:13px;line-height:1.35}
+.mp .sb{display:flex;justify-content:space-between;font-weight:800;font-size:11.5px;margin-bottom:8px;padding:0 4px}
+.mp .ttl{font-family:var(--display);font-size:18px;line-height:1.05;margin-bottom:6px}
+.mp .cap{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink55);font-weight:600}
+.mp .mkc{padding:10px;margin-top:7px;border-radius:14px}
+.mp .mkb{padding:7px;font-size:12.5px;margin-top:7px}
+.wave{display:flex;align-items:center;gap:6px;background:var(--ink);color:#fff;border-radius:99px;padding:6px 10px;margin-top:7px;font-weight:700;font-size:12px}
+.wave .pl{width:22px;height:22px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:10px;flex:0 0 auto}
+.wave i{display:inline-block;width:3px;border-radius:2px;background:var(--cyan)}
+.hc{display:flex;gap:8px;align-items:center}
+.hc .av{width:44px;height:44px;margin:0}
+.chip{display:inline-block;background:var(--pk2);border-radius:99px;padding:1px 8px;font-size:11.5px;font-weight:700;margin:3px 3px 0 0}
+.chat{display:flex;flex-direction:column;gap:5px;margin-top:6px}
+.chat div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:6px 8px;font-size:12.5px}
+.chat div b{font-size:11.5px;color:var(--purple);display:block}
+.chat .me{background:var(--pk2);align-self:flex-end;max-width:88%}
+.mask{font-family:var(--mono);background:#FFF0B3;border-radius:4px;padding:0 3px;letter-spacing:.05em}
+.flag{font-size:11px;color:#B0124B;font-weight:700;margin-top:2px}
+.sfx{display:flex;align-items:center;gap:6px}
+.sfx .fl{font-family:var(--display);font-size:30px;color:var(--orange);line-height:1}
+.fam{display:grid;grid-template-columns:repeat(3,1fr) 1.25fr;gap:14px;margin-top:14px;align-items:start}
+.rl{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
+.rl span.r{font-family:var(--mono);font-size:10px;font-weight:600;border-radius:5px;padding:1px 6px;background:var(--ink);color:#fff}
+.bar2{height:10px;border-radius:99px;border:1.5px solid var(--ink);background:#fff;overflow:hidden;margin-top:4px}
+.bar2 i{display:block;height:100%;background:var(--green)}
+.ev{border:1.5px solid var(--ink);border-radius:12px;padding:7px 9px;margin-top:6px;font-size:12.5px;background:#fff}
+.ev b{display:block;font-size:13px}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;border:2.5px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);font-size:16px;background:#fff}
+.cmp th{font-family:var(--mono);font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;padding:10px 14px;text-align:left;background:var(--ink);color:#fff;font-weight:500}
+.cmp td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:top}
+.cmp td:first-child{font-weight:800;width:22%}
+.cmp td:nth-child(2){background:#F2F2F2}
+.cmp td:nth-child(3){background:var(--pk2);font-weight:700}
+/* market */
+.vs{display:grid;grid-template-columns:1fr 1fr;border:2.5px solid var(--ink);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.vs>div{padding:18px}
+.vs>div:first-child{background:#EDEDED;border-right:2.5px solid var(--ink)}
+.vs>div:last-child{background:var(--pk2)}
+.vs .num{font-size:30px}
+.vs ul{list-style:none;font-size:15.5px;margin-top:8px}
+.vs li{padding:5px 0;border-top:1px dashed var(--line)}
+.chal{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.globe{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.globe .card{padding:16px}
+.globe .ph{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--pink)}
+
+/* plan */
+.wf{display:flex;align-items:flex-end;gap:12px;height:250px;border-bottom:2.5px solid var(--ink);padding:0 4px}
+.wf .c{flex:1;position:relative;height:100%}
+.wf .c i{position:absolute;left:0;right:0;border:2.5px solid var(--ink);border-radius:9px}
+.wf .c b{position:absolute;left:0;right:0;text-align:center;font-family:var(--display);font-size:20px}
+.wfx{display:flex;gap:12px;padding:7px 4px 0}.wfx span{flex:1;text-align:center;font-size:13.5px;font-weight:700;line-height:1.25}
+.rm3 .card h3{display:flex;justify-content:space-between;align-items:center}
+
+/* me */
+.about{display:grid;grid-template-columns:260px 1fr 1fr;gap:26px;align-items:start}
+.pic{border:3px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:6px 6px 0 var(--pink);background:var(--yellow)}
+.pic img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.mek{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mek>div{border:2px solid var(--ink);border-radius:14px;padding:10px;background:#fff}
+.mek .num{font-size:26px;color:var(--pink)}
+.mek span{font-size:13.5px;color:var(--ink70);display:block;margin-top:3px;line-height:1.3}
+.why{display:flex;flex-direction:column;gap:10px}
+.why div{border:2.5px solid var(--ink);border-radius:16px;padding:12px 14px;background:#fff;box-shadow:3px 3px 0 var(--ink)}
+.why b{display:block;font-family:var(--display);font-size:19px;margin-bottom:2px}
+.why .ask{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--pink);font-weight:600;text-transform:uppercase}
+.why p{font-size:15px;color:var(--ink70);line-height:1.4}
+footer{background:var(--ink);color:var(--cream);padding:40px 0 34px}
+footer ol{columns:2;column-gap:36px;font-size:13.5px;line-height:1.5;color:rgba(255,247,242,.78);padding-left:18px}
+footer li{margin-bottom:5px;break-inside:avoid}
+
+@media (max-width:1050px){
+ .hero .top,.verdict,.chal{grid-template-columns:1fr}
+ .kpis{grid-template-columns:repeat(3,1fr)}.kpis div:nth-child(3){border-right:0}
+ .flow{grid-template-columns:1fr;gap:8px}.farr{transform:rotate(90deg);height:34px}
+ .founder,.globe,.rm3{grid-template-columns:1fr}
+ .stagem{grid-template-columns:repeat(3,1fr)}
+ .fam{grid-template-columns:repeat(2,1fr)}
+ .mocks{grid-template-columns:1fr 1fr}
+ .adstats{grid-template-columns:repeat(3,1fr)}
+ .angles,.audit,.coh,.g4{grid-template-columns:repeat(2,1fr)}
+ .insp{grid-template-columns:repeat(2,1fr)}
+ .life{grid-template-columns:1fr}.life>div{border-right:0;border-bottom:2.5px solid var(--ink)}
+ .about{grid-template-columns:240px 1fr}.about>div:last-child{grid-column:1/-1}
+ .bubble{display:none}
+}
+@media (max-width:700px){
+ body{font-size:16.5px}
+ .mocks{grid-template-columns:1fr}
+ .stagem,.fam{grid-template-columns:1fr}
+ .coh{grid-template-columns:1fr!important}
+ .card{min-width:0}
+ .g2,.g3,.g4,.angles,.audit,.coh,.insp,.adstats,.about,.vs{grid-template-columns:1fr}
+ .s2{grid-column:auto}
+ .kpis{grid-template-columns:repeat(2,1fr)}.kpis div{border-bottom:1px solid rgba(255,247,242,.15)}
+ .vs>div:first-child{border-right:0;border-bottom:2.5px solid var(--ink)}
+ .ig div{grid-template-columns:120px 1fr 70px}
+ .lang div{grid-template-columns:86px 1fr 50px}
+ .nav-cta{display:none}
+ section{padding:40px 0}
+ footer ol{columns:1}
+ .stack div{font-size:11px;padding:0 5px}.stack div span{font-size:18px}
+ .wfx span{font-size:11px}.wf .c b{font-size:15px}
+ .shots img{width:46%}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-in">
+ <img src="assets/img/frnd-logo-pink.svg" alt="FRND">
+ <div class="nav-links"><a href="#context">Context</a><a href="#engine">Engine</a><a href="#ads">Ads &amp; Insta</a><a href="#retention">Retention</a><a href="#market">Market</a><a href="#plan">Plan</a></div>
+ <a class="nav-cta" href="#me">Why me</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+ <div class="bubble" style="right:3%;top:96px">Phir milenge?</div>
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <span class="mono" style="background:var(--ink);border-radius:99px;padding:6px 14px">A growth plan for FRND · Nov 2026</span>
+    <h1 style="margin-top:16px">Speak freely.<span>Stay longer.</span></h1>
+    <p class="sub">FRND has proved Bharat will pay to talk. The next ₹400 Cr will not come from buying more installs. It will come from keeping the people who already found a voice they like.</p>
+    <div class="byline"><img src="assets/img/preetam.webp" alt="Preetam Priyabrat"><div><b>Preetam Priyabrat</b><br>Independent work for the Growth Analyst role</div></div>
+   </div>
+   <div class="thesis">
+    <span class="mono">The thesis in one line</span>
+    <div class="big">Growth is real, but it is <em>rented</em>. Retention turns it into owned growth.</div>
+    <ol>
+     <li><span><b>Diagnose:</b> ~5,700 live Meta ads and an 82% jump in marketing spend are carrying new-user growth.</span></li>
+     <li><span><b>Retain:</b> turn one good call into a relationship: streaks with a friend, "follow your host", scheduled shows, call receipts and paid FRND Families.</span></li>
+     <li><span><b>Then acquire smarter:</b> host-led and diaspora growth, priced on D7 users, not installs.</span></li>
+    </ol>
+   </div>
+  </div>
+  <div class="kpis">
+   <div><div class="num">₹367 Cr</div><span>FY26 revenue, up 88%</span></div>
+   <div><div class="num">₹600 Cr</div><span>Run-rate, Oct 2026</span></div>
+   <div><div class="num">₹19.3 Cr</div><span>Net profit, 3rd profitable year</span></div>
+   <div><div class="num">~4.5M</div><span>Monthly users, 30 min a day</span></div>
+   <div><div class="num">₹136 Cr</div><span>Paid to creators, up 72%</span></div>
+   <div><div class="num">7.2%</div><span>Revenue from abroad</span></div>
+  </div>
+ </div>
+</header>
+
+<!-- CONTEXT -->
+<section id="context">
+ <div class="wrap">
+  <span class="mono kick">01 · Context in two minutes</span>
+  <h2>People pay to <em>talk</em> to people.</h2>
+  <p class="lede">FRND is a voice-first social app for small-town India. Users hide behind avatars, pick a language and talk. Group rooms and text are free; one-to-one voice and video calls, gifts and some games cost coins.</p>
+  <div class="flow">
+   <div class="fnode"><div class="ic" style="color:var(--pink)">01</div><b>The user</b><p>Mostly men in Tier 2 to 4 towns, 18 to 45, ten Indic languages. Buys coins on UPI. First call is free.</p></div>
+   <div class="farr">→</div>
+   <div class="fnode" style="background:#FFF6D6"><div class="ic" style="color:#C98E00">02</div><b>Coins</b><p>Voice call 15 coins a minute, video 60 a minute, plus gifts in rooms. Daily 45 free coins.</p></div>
+   <div class="farr">→</div>
+   <div class="fnode" style="background:#F2ECFF"><div class="ic" style="color:var(--purple)">03</div><b>The host</b><p>A "FRND RJ" or listener. Gifts and paid minutes convert to cash; withdrawals above ₹100 need KYC and go to UPI.</p></div>
+   <div class="farr">→</div>
+   <div class="fnode" style="background:var(--pk2)"><div class="ic" style="color:var(--pink)">04</div><b>FRND keeps the rest</b><p>Creators got ₹136 Cr of ₹367 Cr in FY26, about 37 paise of every rupee.</p></div>
+  </div>
+  <div class="grid g3 mt">
+   <div class="card s2">
+    <h3>Who are the hosts? Not staff, not influencers.</h3>
+    <ul class="dots" style="font-size:16px">
+     <li><b>Independent users who opt in.</b> FRND describes them as creators who "don't need followers" or a face on camera; they earn from gifts and paid conversations convertible to cash.</li>
+     <li><b>Mostly women from smaller towns</b>, earning around ₹200 to ₹300 a day as pocket money. Only about 25 to 30% of active creators earn anything.</li>
+     <li><b>Recruited actively.</b> Live Meta ads promise "gift rewards" and link to an application form: hosts are a paid acquisition target, just like users.</li>
+     <li><b>Moderated, not managed.</b> Ratings, NEWBIE tags, KYC on payouts and "self-correcting nudges" rather than bans.</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3>Revenue, ₹ Cr</h3>
+    <div class="mini-bars">
+     <div><b>21</b><i style="height:3%"></i></div><div><b>74</b><i style="height:11%"></i></div><div><b>195</b><i style="height:29%"></i></div><div><b>367</b><i style="height:55%"></i></div><div class="arr"><b>600</b><i style="height:90%"></i></div>
+    </div>
+    <div class="mini-x"><span>FY23</span><span>FY24</span><span>FY25</span><span>FY26</span><span>Run-rate</span></div>
+    <p style="font-size:15px;margin-top:8px" class="muted">Raised only about ₹85 Cr (India Quotient, Elevation, KRAFTON). Loss of ₹13 Cr in FY23, profitable since.</p>
+   </div>
+  </div>
+  <h3 class="mt2" style="font-size:26px">What the founders are saying on LinkedIn</h3>
+  <div class="founder mt">
+   <div class="card"><p class="q">No feed. No followers. Still ₹367 crore in revenue.</p><p style="font-size:15px;margin-top:6px" class="muted">Positions FRND as a creator economy for conversation, not attention.</p><div class="who">Bhanu P. S. Tanwar, CEO · Nov 2026</div></div>
+   <div class="card"><p class="q">Game mechanics are central to how they come back every day.</p><p style="font-size:15px;margin-top:6px" class="muted">His IGDC talk on "Gamification for Bharat": gifting rewards good conversation; trust and safety is the product.</p><div class="who">Bhanu P. S. Tanwar · Oct 2026</div></div>
+   <div class="card"><p class="q">PMF showed up as session time going from 15 to 20 minutes to 30+.</p><p style="font-size:15px;margin-top:6px" class="muted">Users even started their own "FRND RJ" Instagram pages. Nearly ₹5 Cr now goes into moderation and AI safety.</p><div class="who">Harshvardhan Chhangani, CPO · Jul 2026</div></div>
+  </div>
+  <div class="call cy mt"><b>What they are focused on:</b> safety as the product (independent audit found over 95% of conversations compliant; work with the Finance Ministry's FIU on misuse), gamification, Indic languages, and a wider "house of apps" under Interact Group, with an eye on exporting consumer products after a Japan trade visit. They are also hiring a Chief of Staff to "own company-level bets".</div>
+  <p class="src">Sources: founders' LinkedIn posts (read 24 Nov 2026); FRND FY26 release via Entrackr; Mint and ETtech reporting on host earnings; Digital Terminal interview (KYC rule); in-app pricing seen 23 Nov 2026.</p>
+ </div>
+</section>
+
+<!-- ENGINE -->
+<section class="band" id="engine">
+ <div class="wrap">
+  <span class="mono kick">02 · Is the model working?</span>
+  <h2>Strong core. <em>Leaky front door.</em></h2>
+  <p class="lede">Yes, people pay for value and the company is profitable. But the latest growth leans on paid acquisition, and the gap between installs and active users says many newcomers never stay.</p>
+  <div class="verdict">
+   <div class="card" style="background:#E9FBF0">
+    <span class="tag t-ok">What's working</span>
+    <div class="big" style="margin:6px 0 10px">The people who stay, <em>stay deep</em>.</div>
+    <ul class="dots" style="font-size:16px">
+     <li><b>30 minutes a day</b> per user, up from 15 to 20 before PMF.</li>
+     <li><b>Run-rate doubled in about a year:</b> founders cited ~₹300 Cr ARR in a 2025 podcast; ₹600 Cr by Oct 2026.</li>
+     <li><b>Profitable three years running</b> with only ~₹85 Cr raised.</li>
+     <li><b>Creators are paid well enough to stay:</b> ₹136 Cr in FY26, up 72%.</li>
+    </ul>
+   </div>
+   <div class="card" style="background:#FFF0F5">
+    <span class="tag t-no">What's leaking</span>
+    <div class="big" style="margin:6px 0 10px">New users are <em>bought, then lost</em>.</div>
+    <div class="leak">
+     <div style="background:#fff">Android installs, all time <span class="num">50M+</span></div>
+     <div style="background:#fff;margin-left:12%">Monthly active users <span class="num">4.5M</span></div>
+     <div style="background:var(--pink);color:#fff;margin-left:24%">Active share of installs <span class="num">~9%</span></div>
+    </div>
+    <p style="font-size:15px;margin-top:10px" class="muted">Installs include reinstalls, so treat 9% as a signal, not a churn rate. MAU rose from 3M (Aug) to 4.5M (Nov), the same months most live ads went up.</p>
+   </div>
+  </div>
+  <div class="grid g3 mt">
+   <div class="card s2">
+    <h3>Where each ₹100 of FY26 revenue went</h3>
+    <div class="stack mt" style="margin-top:8px">
+     <div style="width:35%;background:var(--purple);color:#fff"><span>₹37</span>Creators</div>
+     <div style="width:40%;background:var(--pink);color:#fff"><span>₹42</span>Ads and marketing</div>
+     <div style="width:15%;background:#fff"><span>₹15</span>Team, tech</div>
+     <div style="width:10%;background:var(--yellow);padding:0 6px"><span>₹6</span>EBITDA</div>
+    </div>
+    <p style="font-size:16px;margin-top:12px"><b>Marketing grew 82% while revenue grew 88%.</b> Efficiency held, but did not improve. Every point of retention is marketing money that does not have to be spent again.</p>
+   </div>
+   <div class="card">
+    <h3>Trust leaks in reviews</h3>
+    <p style="font-size:15px" class="muted">Play 3.9 to 4.1 stars vs iOS 4.6. Repeated themes:</p>
+    <ul class="dots" style="font-size:15.5px">
+     <li>"Coins deducted without a call"</li><li>"Very expensive"</li><li>"Fake profiles, voice changers"</li><li>No Apple Pay; no follow or DM; hard to delete account</li>
+    </ul>
+   </div>
+  </div>
+  <p class="src">Sources: FY26 release; IndiaQuotient podcast note on ARR; frnd.app (Aug 2026); AppBrain and Grand Screen install bands and reviews; App Store listing reviews; mwm.ai review summary. Derived figures are mine.</p>
+ </div>
+</section>
+
+<!-- ADS & INSTA -->
+<section id="ads">
+ <div class="wrap">
+  <span class="mono kick">03 · Acquisition audit: Meta Ad Library and Instagram</span>
+  <h2>A regional <em>ad machine</em>, built on one feeling.</h2>
+  <p class="lede">Read on 24 Nov 2026 from Meta's Ad Library (India, keyword "FRND", active ads, sorted by impressions) and FRND's Instagram. In a 170-ad sample, about 97% came from FRND-run pages.</p>
+  <div class="adstats">
+   <div class="card"><div class="num">~5,700</div><p>Ads live in India right now (~6,000 including paused)</p></div>
+   <div class="card"><div class="num">23+</div><p>Facebook pages running them, many per language and gender</p></div>
+   <div class="card"><div class="num">88%</div><p>Video. ~470 text-on-image, ~22 plain images</p></div>
+   <div class="card"><div class="num">70%</div><p>Of the top 170 ads started in Sep and Oct 2026</p></div>
+   <div class="card"><div class="num">~560</div><p>Live ads abroad: UAE ~250, Saudi ~160, US ~150</p></div>
+  </div>
+  <div class="grid g3 mt">
+   <div class="card">
+    <h3>Ads by language</h3>
+    <div class="lang mt" style="margin-top:8px">
+     <div>Hindi<i style="width:100%;background:var(--pink)"></i><span>~770</span></div>
+     <div>Tamil<i style="width:91%;background:var(--purple)"></i><span>~700</span></div>
+     <div>Kannada<i style="width:79%;background:var(--purple)"></i><span>~610</span></div>
+     <div>Malayalam<i style="width:78%;background:var(--purple)"></i><span>~600</span></div>
+     <div>Telugu<i style="width:58%;background:var(--purple)"></i><span>~450</span></div>
+     <div>Marathi<i style="width:49%;background:var(--cyan)"></i><span>~380</span></div>
+     <div>Bengali<i style="width:23%;background:var(--cyan)"></i><span>~180</span></div>
+     <div>English<i style="width:21%;background:var(--yellow)"></i><span>~160</span></div>
+    </div>
+    <p style="font-size:15px;margin-top:10px"><b>The four South Indian languages carry ~2,360 ads, 3x Hindi.</b> Odia, Punjabi and Gujarati appear too.</p>
+   </div>
+   <div class="card">
+    <h3>Format mix</h3>
+    <div style="display:flex;gap:18px;align-items:center;margin-top:10px">
+     <div class="donut"></div>
+     <div class="legend"><div><i style="background:var(--pink)"></i>Video 88%</div><div><i style="background:var(--yellow)"></i>Text on image 8%</div><div><i style="background:var(--cyan)"></i>Other 4%</div></div>
+    </div>
+    <p style="font-size:15px;margin-top:12px">Short, 10 to 35 second vertical videos, mostly a female voice speaking to camera or avatar animation. Nearly every ad ends on <b>"First call free"</b>.</p>
+   </div>
+   <div class="card">
+    <h3>The page network</h3>
+    <div class="pages mt" style="margin-top:8px">
+     <span class="pill p-pk">My Telugu FRND</span><span class="pill p-pk">My Kannadiga FRND</span><span class="pill p-pk">My Mallu FRND</span><span class="pill p-pk">My Tamil FRND</span><span class="pill p-pk">FRND-Tamil Nadu</span><span class="pill p-pk">FRND Marathi</span><span class="pill p-pk">FRND Kerala</span><span class="pill p-u">FRND Male</span><span class="pill p-u">FRND-Safe Space</span><span class="pill p-y">FRND Experiments</span><span class="pill p-y">FRND App AA</span><span class="pill">+ 12 more</span>
+    </div>
+    <p style="font-size:15px;margin-top:10px"><b>Pages named for a language, or for men vs women</b>, so the advertiser name itself feels local. Test pages suggest a structured creative-testing system.</p>
+   </div>
+  </div>
+  <h3 class="mt2" style="font-size:26px">Eight angles, ranked by what Meta is showing most</h3>
+  <div class="angles mt">
+   <div class="angle" style="background:#FFF0F5"><span class="pill p-pk" style="align-self:flex-start">#1 by impressions</span><h3 class="mt" style="margin-top:8px">Always someone awake</h3><div class="ex">"Din ho ya raat ho, mann karta hai baat ho."</div><div class="ex">"Jab raat ko neend na aaye..."</div><div class="who">FRND main page · since 15 Sep</div></div>
+   <div class="angle"><span class="pill p-y" style="align-self:flex-start">Most copied template</span><h3 class="mt" style="margin-top:8px">Heavy heart, your language</h3><div class="ex">"Mann heavy? Talk in your own language. First call free."</div><div class="who">Same script in 8+ languages, many pages</div></div>
+   <div class="angle"><span class="pill p-c" style="align-self:flex-start">#2, running since 10 Jul</span><h3 class="mt" style="margin-top:8px">Everyone's on it (FOMO)</h3><div class="ex">"Everyone is making friends on FRND, and you're still thinking?" (Marathi)</div><div class="who">One of the longest-running top ads</div></div>
+   <div class="angle"><span class="pill" style="align-self:flex-start">#4 by impressions</span><h3 class="mt" style="margin-top:8px">Privacy first</h3><div class="ex">"No number sharing. No DP. Only safe, true talk."</div><div class="who">Find FRNDs · Hindi</div></div>
+   <div class="angle" style="background:#F2ECFF"><span class="pill p-u" style="align-self:flex-start">Supply side</span><h3 class="mt" style="margin-top:8px">Women: a safe friend</h3><div class="ex">"Why a boyfriend when you have a good FRND?"</div><div class="ex">"10 lakh+ Tamil women use FRND daily."</div><div class="who">FRND Kannadigas, FRND-Tamil Nadu</div></div>
+   <div class="angle" style="background:#F2ECFF"><span class="pill p-u" style="align-self:flex-start">Host recruitment</span><h3 class="mt" style="margin-top:8px">Earn gift rewards</h3><div class="ex">"Make friends and win gift rewards. Register now."</div><div class="who">Some link to a Google Form "Apply now"</div></div>
+   <div class="angle" style="background:#FFF6D6"><span class="pill p-o" style="align-self:flex-start">Risky</span><h3 class="mt" style="margin-top:8px">Talk to girls, no number</h3><div class="ex">"Bina number ke ladkiyon se baatein karo."</div><div class="who">FRND App · Hindi. Works for clicks, hurts trust and app-store standing</div></div>
+   <div class="angle"><span class="pill" style="align-self:flex-start">Hyperlocal</span><h3 class="mt" style="margin-top:8px">Your own town</h3><div class="ex">"Open your heart to our Kurnool people."</div><div class="who">My Telugu FRND. Worth scaling to more districts</div></div>
+  </div>
+  <div class="call pk mt"><b class="big" style="font-size:24px">Read-out:</b> the ads sell <b>relief from loneliness</b>, translated into every South Indian language, with a free first call as the hook. That buys an install and one conversation. <b>Nothing in the ads promises a reason to come back</b>: no shows, no friends, no community. That is the retention gap, visible from outside. Copycats are already bidding on the same idea ("Real Frnd" at ₹1 a call).</div>
+
+  <div class="grid g2 mt2">
+   <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px"><h3>Instagram @frndapp: views are bought</h3><span class="pill">659K followers · 1,282 posts</span></div>
+    <p style="font-size:15.5px" class="muted">Latest reels: views vs likes. Purple are creator collabs, yellow is FRND's own post.</p>
+    <div class="ig mt" style="margin-top:10px">
+     <div><b>Creator · Diwali prank</b><i style="width:100%"></i><span>3.6M · 2.3K</span></div>
+     <div><b>Creator · "Guess the imposter"</b><i style="width:53%"></i><span>1.9M · 1.1K</span></div>
+     <div><b>Creator · "New friends" skit</b><i style="width:17%"></i><span>607K · 2.3K</span></div>
+     <div><b>Creator · Diwali skit</b><i style="width:13%"></i><span>475K · 475</span></div>
+     <div><b>Creator · AI cartoon</b><i style="width:11%"></i><span>390K · 231</span></div>
+     <div><b>Creator · "Aunty" skit</b><i style="width:8%"></i><span>278K · 261</span></div>
+     <div class="own"><b>FRND's own reel</b><i style="width:1.5%"></i><span>24.5K · 4</span></div>
+    </div>
+    <p style="font-size:15px;margin-top:10px">Likes run at <b>0.06% to 0.4% of views</b>, far below normal organic reels. These are paid partnerships used as ad creative (the "Ghar Jaisi Diwali" push put out ~16 reels in four days, most of them creator collabs), not a community talking about FRND.</p>
+   </div>
+   <div class="card">
+    <h3>What this means for acquisition</h3>
+    <ul class="dots" style="font-size:16px">
+     <li><b>Top-of-mind is rented, not earned.</b> Reach comes from creators' audiences; FRND's own voice gets almost no response.</li>
+     <li><b>The best UGC is unused.</b> Users already run "FRND RJ" fan pages, and hosts like Sreesai (Telugu, 7,000 listeners in three months) have real stories. Make hosts the creators.</li>
+     <li><b>Fix the funnel before the spend.</b> Optimise ads on "first paid minute in 72 hours" and D7 retention, not installs, and cap risky angles.</li>
+     <li><b>Four plays, small and cheap:</b> host invite links, referral paid on activation (today 10 coins on sign-up), district-level hyperlocal ads, and moments (cricket, festivals, exam-result nights).</li>
+    </ul>
+   </div>
+  </div>
+  <p class="src">Sources: Meta Ad Library (counts are Meta's rounded estimates; language is Meta's tag, so not all ads are tagged); Instagram @frndapp and linked reels (read 24 Nov 2026); founders' LinkedIn; referral terms on public FAQs.</p>
+ </div>
+</section>
+
+<!-- RETENTION -->
+<section class="band" id="retention">
+ <div class="wrap">
+  <span class="mono kick">04 · Retention, the core of this plan</span>
+  <h2>From one good call to <em>"mera FRND"</em>.</h2>
+  <p class="lede">The retention job is to convert a stranger's first call into a <b>relationship</b> (a host or friend they return to), a <b>ritual</b> (a time they open the app) and a <b>place</b> (a room or club that feels like theirs).</p>
+
+  <h3 style="font-size:26px">What FRND already has, and what is missing</h3>
+  <div class="audit mt">
+   <div class="card"><span class="tag t-ok">Exists</span><h3>Daily free coins</h3><p>45 coins a day. But no streak, and a rolling 24-hour timer lets the habit drift.</p></div>
+   <div class="card"><span class="tag t-ok">Exists</span><h3>Rooms, Radio, games</h3><p>Connect, Making, Radio, Celeb Connect, Damsharas, Raja Rani Chor Police. Rooms show ratings and listener counts.</p></div>
+   <div class="card"><span class="tag t-ok">Exists</span><h3>Gifts and leaderboards</h3><p>Status inside rooms, and income for hosts. The core engine.</p></div>
+   <div class="card"><span class="tag t-ok">Exists</span><h3>Safety and nudges</h3><p>Avatars, KYC, moderation, nudges over bans. Founders tie this directly to retention.</p></div>
+   <div class="card"><span class="tag t-part">Partial</span><h3>Friends and Recents</h3><p>A FRND tab and Recents exist, but reviewers still ask for follow and DM.</p></div>
+   <div class="card"><span class="tag t-part">Partial</span><h3>Referral</h3><p>10 coins per sign-up: too small to matter, and paid on install, not on a real conversation.</p></div>
+   <div class="card"><span class="tag t-no">Missing</span><h3>Rituals</h3><p>No streaks, no schedule, no "Remind me" for shows, no weekly seasons.</p></div>
+   <div class="card"><span class="tag t-no">Missing</span><h3>Trust receipts</h3><p>No visible call receipt, no spend controls. The #1 review complaint is coins "deducted".</p></div>
+  </div>
+
+  <div class="grid g3 mt2" style="align-items:start">
+   <div class="card s2" style="background:var(--ink);color:#fff">
+    <span class="mono" style="color:var(--pink)">North star I'd propose</span>
+    <div class="big" style="color:#fff;margin:8px 0">Weekly Connected Users: <em>2+ calls of 3+ minutes a week, at least one with someone they've spoken to before.</em></div>
+    <p style="font-size:16px;color:rgba(255,247,242,.8)">It rewards relationships, not raw minutes, so it moves with both retention and revenue. Guardrails: reports per 1,000 minutes, host earnings per hour, refund complaints.</p>
+   </div>
+   <div class="card" style="background:var(--yellow)">
+    <h3>The aha-moment hypothesis</h3>
+    <p style="font-size:16px">One call of 3+ minutes in your language, <b>plus a second call with the same person within 7 days</b>. I'd test it in week one by comparing users who stayed to day 30 against those who left.</p>
+   </div>
+  </div>
+
+  <h3 class="mt2" style="font-size:26px">The plan, stage by stage</h3>
+  <div class="life mt">
+   <div><div class="h" style="background:var(--pink);color:#fff"><span>Day 0 · Activate</span><b>First good call</b></div><ul>
+    <li><b>Language + 3 interests</b>Cricket, songs, films, career, shayari.</li>
+    <li><b>Welcome RJ</b>A trained host on a paid rota takes every first call.</li>
+    <li><b>Hear before you call</b>A 10-second voice hello on every host card, shown before age.</li></ul></div>
+   <div><div class="h" style="background:var(--yellow)"><span>Day 1 to 7 · Ritual</span><b>Reason to return</b></div><ul>
+    <li><b>Dosti Streak</b>Coins grow with the streak; fixed 6 am reset.</li>
+    <li><b>Follow your host</b>"Riya is online" alert, like following an astrologer on Astrotalk.</li>
+    <li><b>Remind me</b>On scheduled Radio shows.</li></ul></div>
+   <div><div class="h" style="background:var(--cyan)"><span>Day 7 to 30 · Deepen</span><b>Become a regular</b></div><ul>
+    <li><b>FRND streak</b>Talk to the same FRND every day; both earn a bonus on day 7.</li>
+    <li><b>Family invite</b>After 5 good calls, an invite to a FRND Family.</li>
+    <li><b>Recharge offer after the 3rd good call</b>Not on day 0.</li></ul></div>
+   <div><div class="h" style="background:var(--purple);color:#fff"><span>Day 30+ · Belong</span><b>Own a place</b></div><ul>
+    <li><b>FRND Families</b>Paid, moderated group chats with roles, goals and events.</li>
+    <li><b>FRND Pass</b>Weekly pass on UPI autopay.</li>
+    <li><b>Become a host</b>Performers invited to a Host Academy.</li></ul></div>
+   <div><div class="h" style="background:var(--orange);color:#fff"><span>Lapsed · Win back</span><b>Come back warm</b></div><ul>
+    <li><b>A voice, not a coupon</b>Opt-in voice note from a host they rated 5 stars.</li>
+    <li><b>Streak repair</b>Restore a lost streak once.</li>
+    <li><b>Holdouts</b>10% held back on every flow.</li></ul></div>
+  </div>
+  <div class="stagem">
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>45</span></div>
+    <div class="cap">Day 0 · Host card</div><div class="ttl">Hear before you call</div>
+    <div class="mkc" style="background:#fff"><div class="hc"><div class="av"><img src="assets/img/face-1.webp" alt=""></div><div><b>Riya</b> · Lucknow<br><span class="chip">हिन्दी</span><span class="chip">Cricket</span><span class="chip">Old songs</span></div></div>
+     <div class="wave"><span class="pl">▶</span><i style="height:8px"></i><i style="height:14px"></i><i style="height:6px"></i><i style="height:16px"></i><i style="height:10px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:15px"></i><i style="height:9px"></i><span style="margin-left:auto">0:10</span></div>
+     <p style="font-size:12px;margin-top:5px" class="muted">"Hi, main Riya. Cricket aur purane gaane pasand hain, aao baat karte hain."</p></div>
+    <span class="mkb" style="background:var(--blue);color:#fff">First call free · Voice</span></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>45</span></div>
+    <div class="cap">Day 1 to 7 · Daily coins</div><div class="ttl">Day 6 streak</div>
+    <div class="streak"><div class="d">M</div><div class="d">T</div><div class="d">W</div><div class="d">T</div><div class="d">F</div><div class="t">S</div><div>S</div></div>
+    <div class="mkc" style="background:linear-gradient(135deg,#FFE7C2,#F9C98B)"><b>Today: 45 coins</b><br>Day 7: <b>90 coins + gold frame</b>. Resets 6 am daily.</div>
+    <span class="mkb" style="background:#5A2E1C;color:#FFD989">CLAIM 45 COINS</span></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>120</span></div>
+    <div class="cap">Day 7 to 30 · Friend streak</div><div class="ttl">You and Aman</div>
+    <div class="mkc" style="background:#FFF0E6"><div class="sfx"><span class="fl">5</span><div><b>day FRND streak</b><br><span class="muted" style="font-size:12px">You've talked every day since Monday</span></div></div>
+     <div class="streak" style="margin:7px 0 0"><div class="d">✓</div><div class="d">✓</div><div class="d">✓</div><div class="d">✓</div><div class="d">✓</div><div class="t">?</div><div>7</div></div></div>
+    <div class="mkc" style="background:#fff"><b>3 min today keeps it alive</b><br><span class="muted" style="font-size:12px">Day 7: you both get 20 coins and a shared badge</span></div>
+    <span class="mkb" style="background:var(--blue);color:#fff">Call Aman</span></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>80</span></div>
+    <div class="cap">Day 30+ · FRND Family</div><div class="ttl">Lucknow Cricket Adda</div>
+    <div class="chat"><div><b>Aman · Admin</b>Match ke baad 10 baje room?</div><div class="me">Haan! Mera number <span class="mask">xxxxxxxxxx</span> hai<div class="flag">Number hidden by FRND</div></div><div><b>Riya · Host</b>Room ready hai, sab aao</div></div>
+    <span class="mkb" style="background:var(--purple);color:#fff">Fri 9 pm · Family Antakshari</span></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>0</span></div>
+    <div class="cap">Lapsed · Win back</div><div class="ttl">Riya sent a voice note</div>
+    <div class="mkc" style="background:#fff"><div class="hc"><div class="av"><img src="assets/img/face-1.webp" alt=""></div><div><b>Riya</b><br><span class="muted" style="font-size:12px">You rated her 5 stars</span></div></div>
+     <div class="wave"><span class="pl">▶</span><i style="height:10px"></i><i style="height:15px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:16px"></i><i style="height:8px"></i><i style="height:13px"></i><span style="margin-left:auto">0:08</span></div>
+     <p style="font-size:12px;margin-top:5px" class="muted">"Bahut din ho gaye. Aaj baat karein?"</p></div>
+    <div class="mkc" style="background:var(--yellow)"><b>Restore your 12-day streak</b> for 20 coins, once.</div></div>
+  </div>
+
+  <h3 class="mt2" style="font-size:26px">The big new layer: <em style="font-style:normal;color:var(--pink)">FRND Families</em>, paid and moderated group chats</h3>
+  <div class="fam">
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>2,400</span></div>
+    <div class="cap">Step 1 · Create</div><div class="ttl">Start a FRND Family</div>
+    <div class="mkc" style="background:#fff"><div class="rl"><span>Name</span><b>Lucknow Cricket Adda</b></div><div class="rl"><span>Language</span><b>हिन्दी</b></div><div class="rl"><span>Members</span><b>Up to 50</b></div><div class="rl"><span>Create</span><b>2,000 coins</b></div><div class="rl" style="border:0"><span>Membership</span><b>150 coins / month</b></div></div>
+    <span class="mkb" style="background:var(--ink);color:#fff">Create Family</span>
+    <p style="font-size:11.5px;margin-top:6px" class="muted">Illustrative pricing, to be tested.</p></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>400</span></div>
+    <div class="cap">Step 2 · Roles and goals</div><div class="ttl">Members · 38/50</div>
+    <div class="mkc" style="background:#fff">
+     <div class="rl"><span>Aman</span><span class="r" style="background:var(--pink)">MUKHIYA</span></div>
+     <div class="rl"><span>Riya</span><span class="r" style="background:var(--purple)">HOST</span></div>
+     <div class="rl"><span>Sahil</span><span class="r">ADMIN</span></div>
+     <div class="rl" style="border:0"><span>Divya</span><span class="r" style="background:#aaa">NEW</span></div></div>
+    <div class="mkc" style="background:#E9FBF0"><b>Weekly goal: 500 call minutes</b><div class="bar2"><i style="width:72%"></i></div><span class="muted" style="font-size:12px">360 done · Family rank #14 in Lucknow</span></div></div>
+   <div class="mp"><div class="sb"><span>9:41</span><span class="coin"><i></i>400</span></div>
+    <div class="cap">Step 3 · Events</div><div class="ttl">Family events</div>
+    <div class="ev"><b>Family vs Family Antakshari</b>Fri 9 pm · 50 coins entry · winner gets a badge</div>
+    <div class="ev"><b>India vs Australia watch-along</b>Sun 7 pm · open to 3 Families</div>
+    <div class="ev"><b>Diwali Mehfil</b>Shayari and songs · all Families</div>
+    <span class="mkb" style="background:var(--purple);color:#fff">Join with my Family</span></div>
+   <div class="card" style="padding:16px">
+    <h3>Why this unlocks retention and revenue</h3>
+    <ul class="dots" style="font-size:15.5px">
+     <li><b>A place to belong.</b> Users come back for their group, every day, even when no one they know is on a call.</li>
+     <li><b>It pays for itself.</b> A high creation fee, monthly membership coins, paid event entry and in-chat gifts.</li>
+     <li><b>Heavily moderated.</b> Phone numbers, UPI IDs and social handles are masked automatically as <span class="mask">xxxxxxxxxx</span>, so relationships stay on FRND. AI plus human moderators, one-tap report, admins accountable, women-only Families allowed.</li>
+     <li><b>A door to more events.</b> Families join Family-vs-Family events and open rooms, so each group pulls members into the wider app.</li>
+    </ul>
+    <p style="font-size:14.5px;margin-top:6px"><b>Inspired by</b> Bigo and Yalla families, Discord servers and WhatsApp groups. <b>Measure:</b> D30 retention of Family members vs non-members, and membership renewals.</p>
+   </div>
+  </div>
+
+  <h3 class="mt2" style="font-size:26px">Borrowed from apps that already solved it</h3>
+  <div class="insp mt">
+   <div class="card"><img src="assets/img/logos/ico-duolingo.png" alt=""><div><b>Duolingo: streaks and freezes</b><p>The cheapest daily habit loop. <span>FRND:</span> Dosti Streak on daily coins, with a buyable freeze.</p></div></div>
+   <div class="card"><img src="assets/img/logos/ico-snapchat.png" alt=""><div><b>Snapchat: streaks with a person</b><p>Habits tied to one friend outlast solo habits. <span>FRND:</span> friend-to-friend streaks with a bonus for both.</p></div></div>
+   <div class="card"><span class="lt" style="background:var(--orange)">A</span><div><b>Astrotalk: my astrologer</b><p>Same pay-per-minute model, ₹1,176 Cr revenue, built on repeat visits to one expert. <span>FRND:</span> follow a host, see when they're online.</p></div></div>
+   <div class="card"><img src="assets/img/logos/ico-bigo.png" alt=""><div><b>Bigo, Tango, Yalla: families</b><p>Groups compete and protect each other. <span>FRND:</span> FRND Families with weekly room battles.</p></div></div>
+   <div class="card"><span class="lt" style="background:#25D366">W</span><div><b>WhatsApp groups: the daily habit</b><p>Indians open group chats every day. <span>FRND:</span> paid Family chats where numbers are masked and the group stays on FRND.</p></div></div>
+   <div class="card"><img src="assets/img/logos/ico-clubhouse.png" alt=""><div><b>Clubhouse: what not to repeat</b><p>Live audio died when speakers weren't online; it pivoted to async voice messages. <span>FRND:</span> voice notes between FRNDs when no one is live.</p></div></div>
+   <div class="card"><img src="assets/img/logos/ico-discord.png" alt=""><div><b>Discord: servers and roles</b><p>People return to a place, not a feed. <span>FRND:</span> persistent clubs by language and interest.</p></div></div>
+   <div class="card"><img src="assets/img/logos/ico-hinge.png" alt=""><div><b>Hinge: measure outcomes</b><p>Optimise for real connections, not swipes. <span>FRND:</span> "talked again within 7 days" as the key metric.</p></div></div>
+   <div class="card"><span class="lt" style="background:#1DB954">W</span><div><b>Spotify Wrapped</b><p>A yearly, shareable story. <span>FRND:</span> "FRND Wrapped": minutes, languages, top FRNDs, made for Instagram.</p></div></div>
+  </div>
+
+  <h3 class="mt2" style="font-size:26px">Before and after: trust and follow</h3>
+  <div class="mocks mt">
+   <div class="today"><span class="tag t-part">Today in the app</span><div class="shots" style="gap:8px;margin-top:6px"><img src="assets/img/app-daily-coins.webp" alt="Daily coins today"><img src="assets/img/app-radio.webp" alt="FRND Radio today"></div><p style="font-size:14.5px;margin-top:8px">A one-off daily reward and unscheduled rooms. On the right: follow the people you like, and see exactly what each call cost.</p></div>
+   <div class="mock">
+    <div class="sb"><span>9:41</span><span class="coin"><i></i>120</span></div>
+    <div style="font-family:var(--display);font-size:22px">Your FRNDs</div>
+    <div class="frow" style="margin-top:8px">
+     <div class="f"><div class="av"><img src="assets/img/face-1.webp" alt=""></div><span class="on"></span>Riya</div>
+     <div class="f"><div class="av" style="background:var(--cyan)"><img src="assets/img/face-2.webp" alt=""></div><span class="on"></span>Aman</div>
+     <div class="f"><div class="av" style="background:var(--pink)"><img src="assets/img/face-3.webp" alt=""></div>Divya</div>
+     <div class="f"><div class="av" style="background:var(--purple)"><img src="assets/img/face-4.webp" alt=""></div>Sahil</div>
+    </div>
+    <div class="mkc" style="background:var(--pk2)"><b>Riya · Hindi · Cricket</b> · 3-day FRND streak<br><span class="muted">"Last time: the India match." 12 min, Sunday</span>
+     <span class="mkb" style="background:var(--blue);color:#fff">Call again · 15/min</span></div>
+    <span class="mkb" style="background:var(--ink);color:#fff">Tonight 9 pm · Antakshari League · Remind me</span>
+   </div>
+   <div class="mock">
+    <div class="sb"><span>9:41</span><span class="coin"><i></i>75</span></div>
+    <div style="font-family:var(--display);font-size:22px">Call receipt</div>
+    <div class="rcpt mkc" style="background:#fff">
+     <div><span>With</span><b>Riya (Hindi)</b></div>
+     <div><span>Duration</span><b>8 min 20 s</b></div>
+     <div><span>Coins used</span><b>125 (15/min)</b></div>
+     <div><span>Balance</span><b>75 coins</b></div>
+     <div style="border:0"><span>Wrong charge?</span><b style="color:var(--pink)">Report in 1 tap</b></div>
+    </div>
+    <span class="mkb" style="background:var(--yellow)">Rate · Add as FRND · Set daily limit</span>
+   </div>
+  </div>
+
+  <div class="grid g2 mt2">
+   <div class="card">
+    <h3>Who we retain: eight cohorts, not one ICP</h3>
+    <div class="coh" style="grid-template-columns:repeat(2,1fr);margin-top:10px">
+     <div class="card"><span class="pill p-pk">U1 core payer</span><h3>Evening talker</h3><p>Male, 22 to 35, migrant or shift worker. <b>Hook:</b> follow a host, callbacks.</p></div>
+     <div class="card"><span class="pill p-y">U2 volume</span><h3>College timepass</h3><p>18 to 22, low wallet. <b>Hook:</b> games, streaks, leagues.</p></div>
+     <div class="card"><span class="pill p-u">U3 high value</span><h3>Romance seeker</h3><p>Drawn by #MeraWalaFRND. <b>Hook:</b> coaching-style hosts. Strict moderation.</p></div>
+     <div class="card"><span class="pill p-c">U4 future host</span><h3>The performer</h3><p>Sings, shayari, mimicry. <b>Hook:</b> scheduled shows, followers.</p></div>
+     <div class="card"><span class="pill p-o">U5 trust anchor</span><h3>Safe listener</h3><p>Women 25 to 45. <b>Hook:</b> women-only rooms, FRND Hai.</p></div>
+     <div class="card"><span class="pill p-g">U6 global</span><h3>Homesick diaspora</h3><p>Gulf workers, US families. <b>Hook:</b> festival and cricket rooms.</p></div>
+     <div class="card host"><span class="pill p-k">H1 host</span><h3>Pocket-money host</h3><p>₹200 to ₹300 a day. <b>Lever:</b> peak-hour bonus, fast UPI payout.</p></div>
+     <div class="card host"><span class="pill p-k">H2 host</span><h3>Career RJ</h3><p>Rated 4.5+, has regulars. <b>Lever:</b> show slots, fan invite links.</p></div>
+    </div>
+   </div>
+   <div>
+    <div class="card">
+     <h3>How I'd read the data in week one</h3>
+     <table class="heat">
+      <tr><th>Cohort cut</th><th>D1</th><th>D7</th><th>D30</th><th>D90</th></tr>
+      <tr><td>Meta, by language page</td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      <tr><td>Creator collab</td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      <tr><td>Organic and referral</td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      <tr><td>First call: free vs paid</td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      <tr><td>First call with 4.5+ host</td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      <tr class="tg"><td>Generic app bar</td><td>50%</td><td>25%</td><td>15%</td><td>·</td></tr>
+     </table>
+     <p style="font-size:15px;margin-top:8px"><b>Reading rule:</b> the D1 to D7 drop is onboarding; the D7 to D30 drop is product value. Template, to be filled with FRND data.</p>
+    </div>
+<pre class="mt"><span class="c">-- Question: of the people who joined in Sep and Oct,
+-- how many came back after 7 days and after 30 days?
+-- Split by the ad page that brought them in.</span>
+<span class="k">SELECT</span>
+  ad_page,                                <span class="c">-- e.g. "My Tamil FRND"</span>
+  <span class="k">COUNT</span>(*)               <span class="k">AS</span> new_users,
+  <span class="k">AVG</span>(back_on_day_7)  * 100 <span class="k">AS</span> pct_back_day_7,
+  <span class="k">AVG</span>(back_on_day_30) * 100 <span class="k">AS</span> pct_back_day_30,
+  <span class="k">AVG</span>(called_same_person_again) * 100 <span class="k">AS</span> pct_repeat_call
+<span class="k">FROM</span> new_users_sep_oct   <span class="c">-- one row per user; 1 = yes, 0 = no</span>
+<span class="k">GROUP BY</span> ad_page
+<span class="k">ORDER BY</span> new_users <span class="k">DESC</span>;</pre>
+<p style="font-size:14.5px;margin-top:8px" class="muted">In plain words: for each ad page, how many people joined and what share came back a week and a month later. Pages that bring cheap installs but few returners get less budget.</p>
+   </div>
+  </div>
+  <p class="src">Sources: in-app screens (23 Nov 2026); app-store reviews; Astrotalk FY25 revenue (Outlook Business); Soul prospectus coverage (36Kr); Clubhouse coverage (TechCrunch, Startupik). Cohorts are hypotheses until tagged against behaviour.</p>
+ </div>
+</section>
+
+<!-- MARKET -->
+<section id="market">
+ <div class="wrap">
+  <span class="mono kick">05 · Market, competitors and the global plan</span>
+  <h2>Everyone tried live audio. <em>FRND made it pay.</em></h2>
+  <p class="lede">Clubhouse is the closest global cousin: live audio rooms, hosts and listeners. Side by side, it shows why FRND's paid-host model matters.</p>
+  <table class="cmp">
+   <tr><th>Metric</th><th>Clubhouse (USA)</th><th>FRND (India)</th></tr>
+   <tr><td>Active users</td><td>Peak ~1 crore <b>weekly</b> users (Feb to Mar 2021); ~35 lakh by Sep 2021</td><td>~45 lakh <b>monthly</b> users (Nov 2026), and growing</td></tr>
+   <tr><td>Daily users</td><td>Not disclosed</td><td>Not disclosed; ~10 lakh conversations a day, 30 minutes per user</td></tr>
+   <tr><td>Downloads</td><td>40M+ lifetime; under 10 lakh a month by late 2021</td><td>50M+ on Android</td></tr>
+   <tr><td>Revenue</td><td>Effectively zero: tips went 100% to creators and no other revenue stream was ever disclosed</td><td>₹367 Cr in FY26; ₹600 Cr run-rate</td></tr>
+   <tr><td>Money raised</td><td>~₹3,100 Cr; valued at ~₹40,000 Cr at the peak</td><td>~₹85 Cr; profitable three years running</td></tr>
+   <tr><td>Why</td><td>Rooms needed speakers online at the same time, and nobody was paid to be there. Cut over half its staff in 2023 and pivoted to voice messages.</td><td>Paid hosts are always live, and users pay per minute, so demand funds supply.</td></tr>
+  </table>
+  <div class="call pk mt"><b>What it proves:</b> at its peak Clubhouse had about twice FRND's users and earned close to nothing. Users alone do not make a business; a reason to return and a reason to pay do. The lesson to borrow: Clubhouse's pivot to async voice. FRND should let FRNDs send voice notes, so relationships survive when nobody is online.</div>
+  <p class="tiny muted" style="font-size:13.5px;margin-top:8px">Weekly and monthly users are different measures; Clubhouse's peak monthly figure would be higher than its weekly one. Neither company discloses daily users.</p>
+  <div class="tblwrap mt2"><table class="tbl">
+   <tr><th>Player</th><th>Model</th><th>Latest public scale (INR)</th><th>Takeaway for FRND</th></tr>
+   <tr class="hl"><td><img src="assets/img/logos/ico-frnd.png" alt="">FRND</td><td>Avatars, voice rooms, paid 1:1 calls</td><td>₹367 Cr FY26, profitable</td><td>Baseline</td></tr>
+   <tr><td><span class="lt" style="background:var(--orange)">A</span>Astrotalk</td><td>Pay-per-minute talk with experts</td><td>₹1,176 Cr op. revenue FY25; abroad 20% to 37% in a year</td><td>Same model, 3x bigger: repeat visits to "my astrologer" and a diaspora push</td></tr>
+   <tr><td><img src="assets/img/logos/ico-sharechat.png" alt="">ShareChat / Moj rooms</td><td>Live audio rooms inside a content app</td><td>₹471.8 Cr livestream revenue FY26, +9%</td><td>Rooms scale inside a feed, but growth stalls without 1:1 depth</td></tr>
+   <tr><td><span class="lt">E</span>Eloelo (+ Connecto)</td><td>Live social, games, now micro-drama and AI</td><td>₹69.5 Cr FY25, ~₹98 Cr loss; raised ~₹800 Cr (Nov 2026)</td><td>Competes for the same evening hour with AI companions</td></tr>
+   <tr><td><img src="assets/img/logos/ico-dostt.png" alt="">Dostt (Lokal)</td><td>Anonymous 1:1 support calls</td><td>Parent raised ~₹310 Cr</td><td>Rating-based warnings for creators</td></tr>
+   <tr><td><span class="lt" style="background:#aaa">V</span>Vibely (ShareChat)</td><td>Private calling app</td><td>Pulled by Apple, shut June 2026</td><td>"Random or anonymous chat" is now an App Store risk</td></tr>
+   <tr><td><span class="lt" style="background:var(--blue)">J</span>Josh Live Calls, Hello Dost, VoiceClub</td><td>1:1 paid calls with broadcasters</td><td>Not disclosed</td><td>A long tail of clones; plus imported party-room apps (Achat, SUGO)</td></tr>
+   <tr><td><span class="lt" style="background:var(--yellow);color:var(--ink)">Y</span>Yalla (Middle East)</td><td>Voice rooms plus Ludo-style games</td><td>2025: ₹3,419 Cr revenue, ₹1,481 Cr net income, 10.4M payers</td><td>Games as a second engine: ₹1,240 Cr from games</td></tr>
+   <tr><td><img src="assets/img/logos/ico-soul.png" alt="">Soul (China)</td><td>Avatar social with AI matching</td><td>~11M daily users (2025)</td><td>Avatar-only identity can hold ~1.1 crore daily users</td></tr>
+   <tr><td><img src="assets/img/logos/ico-momo.png" alt="">Hello Group (Momo)</td><td>Live video, dating, overseas apps</td><td>Overseas now 27% of revenue, +52%</td><td>Event-led ops; but big spenders are pulling back</td></tr>
+   <tr><td><img src="assets/img/logos/ico-azar.png" alt="">Azar</td><td>1:1 video across borders</td><td>Bought by Match for ~₹17,250 Cr (2021)</td><td>Real-time AI moderation and translation</td></tr>
+  </table></div>
+  <div class="chal mt2">
+   <div class="card"><h3>India-specific challenges</h3><ul class="dots" style="font-size:16px">
+    <li><b>App-store policy:</b> Apple's Feb 2026 rule on random or anonymous chat; Vibely already removed.</li>
+    <li><b>Payments misuse and scrutiny:</b> FRND briefed the Finance Ministry's FIU on curbing misuse.</li>
+    <li><b>Women's safety and a male-heavy user base</b> on every call.</li>
+    <li><b>Billing trust:</b> "coins deducted" is the top complaint.</li>
+    <li><b>Copycats and content giants</b> moving into AI companions and micro-drama.</li></ul></div>
+   <div class="card"><h3>Global challenges</h3><ul class="dots" style="font-size:16px">
+    <li><b>Loneliness is rising worldwide</b> even as social apps multiply (FRND's CPO).</li>
+    <li><b>Dating fatigue:</b> Match Group payers fell 5% to 14.5M.</li>
+    <li><b>Live audio's simultaneity problem</b> killed Clubhouse's rooms.</li>
+    <li><b>Whale dependence:</b> Hello Group reports top spenders pulling back.</li>
+    <li><b>AI companions</b> compete for the same late-night minutes.</li></ul></div>
+  </div>
+
+  <h3 class="mt2" style="font-size:26px">The global plan: 7.2% today is a signal, not a side note</h3>
+  <p style="font-size:17px;max-width:900px" class="muted">About ₹26 Cr of FY26 revenue came from abroad with little dedicated product. FRND ranks in the UAE App Store's social top 20, and ~560 ads already run in the UAE, Saudi Arabia and the US. Astrotalk took its international share from 20% to 37% in a year on the back of the diaspora.</p>
+  <div class="globe mt">
+   <div class="card" style="background:#FFF6D6"><span class="ph">PHASE 1 · 0 to 6 MONTHS</span><h3 class="mt" style="margin-top:6px">Gulf corridor</h3><p style="font-size:15.5px">About one crore Indians live in the GCC. Malayalam, Hindi, Tamil and Telugu rooms timed to Gulf evenings; local-currency packs and Apple Pay; Gulf-based creators.</p></div>
+   <div class="card" style="background:var(--pk2)"><span class="ph">PHASE 2 · 6 TO 12 MONTHS</span><h3 class="mt" style="margin-top:6px">US, UK, Canada evenings</h3><p style="font-size:15.5px">Their evening is India's morning, when hosts are idle. The same hosts earn more without crowding Indian peak hours, at a higher price per minute.</p></div>
+   <div class="card" style="background:#DDF9FF"><span class="ph">PHASE 3 · 12 MONTHS+</span><h3 class="mt" style="margin-top:6px">Shared-language markets</h3><p style="font-size:15.5px">Bengali, Tamil and Hindi hosts can serve Bangladesh, Sri Lanka and Nepal. Test before localising further. Target: 15% of revenue from abroad.</p></div>
+  </div>
+  <p class="src">Sources: The Hustle, TechCrunch, Startupik on Clubhouse; Outlook Business and Inc42 on Astrotalk; Inc42 and Open on ShareChat; Entrackr and YourStory on Eloelo; ETtech on Dostt; Inc42 on Vibely; Yalla FY2025 results; 36Kr on Soul; Hello Group Q2 2026; Match Group Q3 2025; Apple UAE Social chart (seen Nov 2026); MEA on Indians in the GCC. USD converted at ₹100.</p>
+ </div>
+</section>
+
+<!-- PLAN -->
+<section class="band" id="plan">
+ <div class="wrap">
+  <span class="mono kick">06 · Plan and impact</span>
+  <h2>From ₹600 Cr toward <em>~₹1,000 Cr</em>, mostly by keeping users.</h2>
+  <div class="grid g3 mt">
+   <div class="card s2">
+    <div class="wf">
+     <div class="c"><i style="bottom:0;height:54%;background:var(--ink)"></i><b style="bottom:55.5%">600</b></div>
+     <div class="c"><i style="bottom:54%;height:12%;background:var(--purple)"></i><b style="bottom:67.5%">+133</b></div>
+     <div class="c"><i style="bottom:66%;height:6%;background:var(--cyan)"></i><b style="bottom:73.5%">+67</b></div>
+     <div class="c"><i style="bottom:72%;height:7.2%;background:var(--yellow)"></i><b style="bottom:80.5%">+80</b></div>
+     <div class="c"><i style="bottom:79.2%;height:7.9%;background:var(--orange)"></i><b style="bottom:88.5%">+88</b></div>
+     <div class="c"><i style="bottom:0;height:87.1%;background:var(--pink)"></i><b style="bottom:78%;color:#fff">968</b></div>
+    </div>
+    <div class="wfx"><span>Run-rate today</span><span>Retention: MAU 4.5M to 5.5M</span><span>Acquisition: to 6.0M</span><span>Payer share +10%</span><span>Spend per payer +10% (Families, Pass)</span><span>18-month scenario</span></div>
+    <p style="font-size:14px;margin-top:8px" class="muted">₹ Cr annualised. A scenario to size each lever, not a forecast. Holds today's ~₹111 per user per month before the two monetisation steps.</p>
+   </div>
+   <div class="card">
+    <h3>First 90 days</h3>
+    <ul class="dots" style="font-size:15.5px">
+     <li><b>Days 1 to 30, learn:</b> cohort tables by ad page and language, aha-moment study, review mining, host supply heatmap.</li>
+     <li><b>Days 31 to 60, test:</b> voice-intro cards, Dosti Streak, friend streaks, follow-a-host alerts, call receipts.</li>
+     <li><b>Days 61 to 90, scale:</b> FRND Families pilot in two languages, scheduled Radio, Gulf corridor, FRND Pass price test.</li>
+    </ul>
+   </div>
+  </div>
+  <div class="tblwrap mt"><table class="tbl">
+   <tr><th>Experiment</th><th>Hypothesis</th><th>Primary metric</th><th>Guardrail</th></tr>
+   <tr><td>Welcome RJ first call</td><td>A trained host guarantees the aha moment</td><td>D7 retention</td><td>Host cost per new user</td></tr>
+   <tr><td>Dosti Streak</td><td>A visible streak with a fixed reset raises daily opens</td><td>DAU / MAU</td><td>Coin liability</td></tr>
+   <tr><td>Follow a host + online alert</td><td>Repeat contact drives D30</td><td>Repeat-contact rate</td><td>Notification opt-outs</td></tr>
+   <tr><td>Call receipts + daily limit</td><td>Visible billing cuts refund complaints and churn</td><td>Payer D30 retention</td><td>Revenue per payer</td></tr>
+   <tr><td>FRND Families pilot</td><td>A paid group with roles and events lifts D30 and adds membership revenue</td><td>D30 retention of members; renewals</td><td>Reports per chat; number-masking misses</td></tr>
+   <tr><td>Ads optimised on D7 users</td><td>Value-based bidding lowers cost per retained user</td><td>Cost per D7 user</td><td>Install volume</td></tr>
+  </table></div>
+  <div class="grid g3 mt">
+   <div class="card"><h3>Risk: app-store policy</h3><p style="font-size:15.5px">Rename "Random" to intent-based "Match me", retire "talk to girls" ad copy, keep verification visible.</p></div>
+   <div class="card"><h3>Risk: host supply</h3><p style="font-size:15.5px">More users without more hosts means queues and bad calls. Every growth push needs a host plan by language and hour.</p></div>
+   <div class="card"><h3>Risk: over-notifying</h3><p style="font-size:15.5px">Two notifications a day at most, quiet hours, consented WhatsApp only, and holdouts to prove real lift.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ME -->
+<section id="me">
+ <div class="wrap">
+  <span class="mono kick">07 · About me and why me</span>
+  <div class="about">
+   <div>
+    <div class="pic"><img src="assets/img/preetam.webp" alt="Preetam Priyabrat"></div>
+    <div style="margin-top:12px;display:flex;gap:7px;flex-wrap:wrap">
+     <a class="pill p-pk" href="https://www.linkedin.com/in/preetam-priyabrat/" target="_blank" rel="noopener" style="text-decoration:none">LinkedIn</a>
+     <a class="pill" href="https://preetam-priyabrat.netlify.app/" target="_blank" rel="noopener" style="text-decoration:none">Portfolio</a>
+     <a class="pill" href="mailto:priyabratpreetam@gmail.com" style="text-decoration:none">Email</a>
+    </div>
+    <p style="font-size:14.5px;margin-top:8px" class="muted">+91 86028 68333 · Gurugram</p>
+   </div>
+   <div>
+    <h2 style="font-size:clamp(30px,3.6vw,44px)">I grew up <em>where FRND's users live.</em></h2>
+    <p style="font-size:16.5px">From Mhow, near Indore; B.Tech in Electrical Engineering from MIT Manipal; now in Hive School's PGP in Sales, Tech and Entrepreneurship. I turn messy problems into systems and numbers that move.</p>
+    <p style="font-size:16.5px;margin-top:8px">At <b>Priyabrat Industries</b> I ran operations and government sales: 50+ vendors, 150 to 200 dispatches a month, a dashboard that cut delivery delays by 40%, and bids contributing to about ₹12 Cr of revenue. At <b>African Industries Group</b> I owned ₹117 Cr of sourcing across five countries. I founded <b>Gripply</b>, a D2C accessories brand, and ran its Meta ads at about 4.5x ROAS.</p>
+    <div class="mek">
+     <div><div class="num">₹12 Cr</div><span>B2G revenue; win rate 15% to 25%</span></div>
+     <div><div class="num">40%</div><span>Fewer delays from my dashboard</span></div>
+     <div><div class="num">4.5x</div><span>ROAS on Gripply's ads</span></div>
+    </div>
+   </div>
+   <div class="why">
+    <div><span class="ask">Ambiguous problems</span><b>I start from zero data</b><p>This plan came from filings, 5,700 ads, Instagram, founders' posts and the app, with every gap named.</p></div>
+    <div><span class="ask">Data</span><b>I build the dashboard first</b><p>Advanced Excel, basic SQL and Python, and a habit of asking for holdouts before believing attribution.</p></div>
+    <div><span class="ask">Growth</span><b>I've paid for my own CAC</b><p>At Gripply every rupee of Meta spend was mine. I know a cheap install from a customer who returns.</p></div>
+    <div><span class="ask">Bharat</span><b>I speak the user's language</b><p>Hindi-first, small-town India is home, not a persona.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <img src="assets/img/frnd-logo-white.svg" alt="FRND" style="height:32px;margin-bottom:14px">
+  <p style="max-width:820px;margin-bottom:20px;color:rgba(255,247,242,.82);font-size:15px">Independent work by Preetam Priyabrat, November 2026. Not affiliated with or endorsed by FRND or Interact Group. Brand assets belong to their owners. All figures are public and dated; derived numbers are marked; US dollar figures converted at ₹100.</p>
+  <div class="mono" style="color:var(--pink);margin-bottom:10px">Sources</div>
+  <ol>
+   <li>FRND FY26 results: Entrackr, Social Samosa, Storyboard18 (Nov 2026); founders' LinkedIn posts (read 24 Nov 2026)</li>
+   <li>Indian Startup News (FY23 and FY24); Inc42 company profile (FY25); funding: Inc42, YourStory, Venture Intelligence</li>
+   <li>India Quotient: FRND PMF journey and HighIQ podcast note (ARR)</li>
+   <li>frnd.app; Digital Terminal interview with Harshvardhan Chhangani (Jul 2026); ThePrint and Mint on the Safe Space Survey</li>
+   <li>ETtech / Mint on micro-companionship: host earnings, 25 to 30% of creators earning</li>
+   <li>Meta Ad Library, India and UAE/KSA/US, keyword "FRND", active ads (24 Nov 2026)</li>
+   <li>Instagram @frndapp and linked creator reels (24 Nov 2026)</li>
+   <li>AppBrain, Grand Screen, App Store listings and reviews; mwm.ai review summary</li>
+   <li>Outlook Business, Inc42, Indiantelevision on Astrotalk</li>
+   <li>Inc42, Open on Mohalla Tech; Inc42 on Vibely; 9to5Mac on Apple guideline 1.2 (Feb 2026)</li>
+   <li>Entrackr, Telecomlive, YourStory on Eloelo; ETtech on Dostt and Lokal</li>
+   <li>The Hustle, TechCrunch, Startupik, Think Insights on Clubhouse</li>
+   <li>Yalla FY2025 results; 36Kr on Soul; Hello Group Q2 2026; Match Group Q3 2025</li>
+   <li>MEA via The Logical Indian (Indians in GCC); Apple App Store charts (UAE Social Networking)</li>
+  </ol>
+ </div>
+</footer>
+<script>
+const L=[...document.querySelectorAll('.nav-links a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+L.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));s&&io.observe(s)});
+</script>
+</body>
+</html>
